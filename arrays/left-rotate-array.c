@@ -8,8 +8,6 @@ int rotateByOne(int n, int arr[], int size) {
     }
 
     arr[size - 1] = first;
-    
-    return arr[size];
 }
 
 int main() {
